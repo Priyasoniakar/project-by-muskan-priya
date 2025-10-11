@@ -1,0 +1,32 @@
+# priya-exam
+demo
+# question 1 
+git config --global user.name "priya soni"
+ git config --global user.email "dassarcred@gail.com"
+ git config --list
+
+# question2
+mkdir myproject
+ cd myproject
+ git init
+
+# question3 
+
+ echo "Hello i am priya" > hello .txt
+ git add hello.txt
+ git commit -m "First commit"
+ git log --oneline 
+
+# question 4 
+
+echo "First line" > html_1.txt
+ git add html_1.txt
+ git commit -m "Added first line"
+echo "Second line" >> html_2.txt
+ git add html_2.txt
+ git commit -m "Added second line"
+echo "Third line" >> html_3.txt
+ git add html_3.txt
+ git commit -m "Added third line"
+ git log --oneline
+ 
